@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9f1d20">
+  <meta name="description" content="Interactive MCQ practice for BHA 501 International Cuisine I — Unit 1: Introduction to Chinese Cuisine.">
+  <title>Chinese Cuisine | Unit 1 Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">BHA 501 · INTERNATIONAL CUISINE I · THEORY</div>
+      <h1>Introduction to <span>Chinese Cuisine</span></h1>
+      <p>Practice, test your knowledge, and master Unit 1 through interactive multiple-choice questions.</p>
+      <div class="hero-meta"><span>Student practice portal</span><span>•</span><span>Instant feedback</span><span>•</span><span>Progress tracking</span></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome panel">
+      <div>
+        <div class="section-kicker">YOUR LEARNING SPACE</div>
+        <h2>Ready to test your knowledge?</h2>
+        <p>Choose a practice mode and topic. Your answers are checked instantly, and explanations help reinforce the concepts.</p>
+      </div>
+      <div class="stats">
+        <div><strong id="totalCount">45</strong><span>Questions</span></div>
+        <div><strong id="topicCount">8</strong><span>Topics</span></div>
+        <div><strong id="bestScore">—</strong><span>Best score</span></div>
+      </div>
+    </section>
+
+    <section class="controls panel">
+      <div class="control-grid">
+        <label>Practice mode
+          <select id="mode">
+            <option value="practice">Practice — instant feedback</option>
+            <option value="test">Test — feedback at the end</option>
+          </select>
+        </label>
+        <label>Choose topic
+          <select id="category"><option value="all">All Unit 1 topics</option></select>
+        </label>
+        <label>Question order
+          <select id="order">
+            <option value="random">Random questions</option>
+            <option value="original">In syllabus order</option>
+          </select>
+        </label>
+      </div>
+      <div class="actions">
+        <button id="startBtn" class="btn primary">Start practice</button>
+        <button id="reviewBtn" class="btn secondary">Review incorrect answers</button>
+      </div>
+      <p class="small-note">The quiz contains questions drawn from the uploaded Unit 1 study material. Select a topic to focus your revision.</p>
+    </section>
+
+    <section id="quizPanel" class="panel quiz-panel hidden" aria-live="polite">
+      <div class="quiz-top">
+        <div><span class="section-kicker" id="quizCategory">TOPIC</span><h2 id="questionNumber">Question 1</h2></div>
+        <div class="score-pill">Score: <strong id="liveScore">0</strong></div>
+      </div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="progress-label"><span id="progressText">1 of 10</span><span id="answeredText">0 answered</span></div>
+      <h3 id="questionText" class="question-text"></h3>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <div class="quiz-actions">
+        <button id="prevBtn" class="btn secondary">Previous</button>
+        <button id="nextBtn" class="btn primary">Next question</button>
+        <button id="finishBtn" class="btn finish">Finish quiz</button>
+      </div>
+    </section>
+
+    <section id="resultPanel" class="panel result-panel hidden">
+      <div class="section-kicker">PRACTICE SUMMARY</div>
+      <h2 id="resultTitle">Quiz completed!</h2>
+      <div class="result-score"><strong id="finalScore">0%</strong><span id="scoreDetail">0 out of 0 correct</span></div>
+      <div class="result-message" id="resultMessage"></div>
+      <div class="result-actions">
+        <button id="retryBtn" class="btn primary">Try again</button>
+        <button id="reviewAnswersBtn" class="btn secondary">Review answers</button>
+      </div>
+      <div id="answerReview" class="answer-review hidden"></div>
+    </section>
+
+    <section class="bottom-info">
+      <div><span class="info-icon">📚</span><h3>Study by topic</h3><p>Revise geography, regional cuisines, history, staples, tools, hot pot, dim sum and famous dishes.</p></div>
+      <div><span class="info-icon">🎯</span><h3>Learn from feedback</h3><p>Read each explanation to understand why an answer is correct.</p></div>
+      <div><span class="info-icon">📈</span><h3>Track improvement</h3><p>Your best score is saved locally in this browser on this device.</p></div>
+    </section>
+    <footer>Created for student learning · BHA 501 · Unit 1: Introduction to Chinese Cuisine</footer>
+  </main>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
